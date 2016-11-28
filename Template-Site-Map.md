@@ -14,7 +14,7 @@ This is a mapping of data page URLs to openFEC-web-app templates.
 /data/reports/* - `/templates/datatable.html`  
 
 /data/elections - `/templates/election-lookup.html`  
-/elections/* - `/templates/elections.html`  
+/data/elections/* - `/templates/elections.html`  
 
 /data/raising - `/templates/raising-breakdown.html`  
 /data/spending - `/templates/spending-breakdown.html`  

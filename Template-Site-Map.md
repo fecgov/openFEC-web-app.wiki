@@ -1,13 +1,25 @@
 This is a mapping of data page URLs to openFEC-web-app templates.
 
 /data - `/templates/landing.html`  
-/advanced - `/templates/advanced.html`  
-/candidates/* - `/templates/datatable.html`  
-/committees - `/templates/datatable.html`  
-/receipts/* - `/templates/datatable.html`  
-/disbursements/ - `/templates/datatable.html`  
-/filings - `/templates/datatable.html`  
-/independent-expenditures - `/templates/datatable.html`  
-/electioneering-communications - `/templates/datatable.html`  
-/communication-costs - `/templates/datatable.html`  
-/elections - `/templates/election-lookup.html`  
+
+/data/advanced - `/templates/advanced.html`  
+/data/candidates/* - `/templates/datatable.html`  
+/data/committees - `/templates/datatable.html`  
+/data/receipts/* - `/templates/datatable.html`  
+/data/disbursements/ - `/templates/datatable.html`  
+/data/filings - `/templates/datatable.html`  
+/data/independent-expenditures - `/templates/datatable.html`  
+/data/electioneering-communications - `/templates/datatable.html`  
+/data/communication-costs - `/templates/datatable.html`  
+/data/reports/* - `/templates/datatable.html`  
+
+/data/elections - `/templates/election-lookup.html`  
+/elections/* - `/templates/elections.html`  
+
+/data/raising - `/templates/raising-breakdown.html`  
+/data/spending - `/templates/spending-breakdown.html`  
+
+/data/legal/advisory-opinions/- `/templates/legal-advisory-opinions-landing.html`  
+/data/legal/enforcement - `/templates/legal-enforcement-landing.html`  
+/data/legal/statutes - `/templates/legal-statutes-landing.html`  
+

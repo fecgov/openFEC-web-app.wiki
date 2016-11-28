@@ -1,4 +1,5 @@
 This is a mapping of data page URLs to openFEC-web-app templates.  
+`.html` templates use the [Jinja](http://jinja.pocoo.org/) templating engine.  
 `.hbs` are [Handlebars.js](http://handlebarsjs.com/) templates.
   
 --

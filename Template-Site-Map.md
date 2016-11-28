@@ -1,5 +1,5 @@
 This is a mapping of data page URLs to openFEC-web-app templates.  
-`.hbs` refer to [Handlebars.js](http://handlebarsjs.com/) templates.
+`.hbs` are [Handlebars.js](http://handlebarsjs.com/) templates.
   
 --
 

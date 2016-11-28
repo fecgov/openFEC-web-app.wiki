@@ -1,8 +1,13 @@
-This is a mapping of data page URLs to openFEC-web-app templates.
+This is a mapping of data page URLs to openFEC-web-app templates.  
+`.hbs` refer to [Handlebars.js](http://handlebarsjs.com/) templates.
+  
+--
 
 /data - `templates/landing.html`  
 
 /data/advanced - `templates/advanced.html`  
+
+--
 
 **Campaign finance datatables**  
 /data/candidates/*  
@@ -16,9 +21,11 @@ This is a mapping of data page URLs to openFEC-web-app templates.
 /data/reports/*  
 
 The main templates for datatables are:  
-Filters - `templates/partials/<slug>-filter.html` _(slug being candidates, receipts, disbursements, etc)_  
+Filters - `templates/partials/<slug>-filter.html` _(slug being candidates, receipts, etc)_  
 Datatable header - `/static/templates/tables/exportWidget.hbs`  
 Datatable - `templates/datatable.html`  
+
+--
 
 /data/elections - `/templates/election-lookup.html`  
 /data/elections/* - `/templates/elections.html`  

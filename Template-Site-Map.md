@@ -28,13 +28,13 @@ Datatable - `templates/datatable.html`
 
 --
 
-/data/elections - `/templates/election-lookup.html`  
-/data/elections/* - `/templates/elections.html`  
+/data/elections - `templates/election-lookup.html`  
+/data/elections/* - `templates/elections.html`  
 
-/data/raising - `/templates/raising-breakdown.html`  
-/data/spending - `/templates/spending-breakdown.html`  
+/data/raising - `templates/raising-breakdown.html`  
+/data/spending - `templates/spending-breakdown.html`  
 
-/data/legal/advisory-opinions/- `/templates/legal-advisory-opinions-landing.html`  
-/data/legal/enforcement - `/templates/legal-enforcement-landing.html`  
-/data/legal/statutes - `/templates/legal-statutes-landing.html`  
+/data/legal/advisory-opinions/- `templates/legal-advisory-opinions-landing.html`  
+/data/legal/enforcement - `templates/legal-enforcement-landing.html`  
+/data/legal/statutes - `templates/legal-statutes-landing.html`  
 

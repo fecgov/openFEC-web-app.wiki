@@ -11,8 +11,8 @@ This is a mapping of data page URLs to openFEC-web-app templates.
 --
 
 **Campaign finance datatables**  
-/data/candidates/<candidate> - `templates/candidates-single.html`, `templates/partials/candidate/*`
-/data/committees/<committee>  - `templates/committees-single.html`, `templates/partials/committee/*`
+/data/candidates/(candidate) - `templates/candidates-single.html`, `templates/partials/candidate/*`
+/data/committees/(committee)  - `templates/committees-single.html`, `templates/partials/committee/*`
 /data/receipts/*  
 /data/disbursements  
 /data/filings  

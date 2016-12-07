@@ -38,3 +38,5 @@ Datatable - `templates/datatable.html`
 /data/legal/enforcement - `templates/legal-enforcement-landing.html`  
 /data/legal/statutes - `templates/legal-statutes-landing.html`  
 
+### Finding a template
+Templates are defined in both `routes.py` and `views.py`.

@@ -48,7 +48,7 @@ $(document).ready(function() {
   });
 });
 ```
-The `path` property is the path to the API (https://api.open.fec.gov/developers/). For example to connect to /candidates/totals, the path would be `['candidates', 'totals']. The `order` property refers to the column that the Datatable will be sorted by default. In the above sample code, it would be the fourth column in descending order.
+The `path` property is the path to the API (https://api.open.fec.gov/developers/). For example to connect to /candidates/totals, the path would be `['candidates', 'totals']`. The `order` property refers to the column that the Datatable will be sorted by default. In the above sample code, it would be the fourth column in descending order.
 
 #### Set up Datatable column data
 In `/static/js/modules/columns.js`, add a new variable:

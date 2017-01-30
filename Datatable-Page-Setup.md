@@ -3,7 +3,7 @@ In example code, replace `foo` with the appropriate variable for the datatable.
 
 #### Set up a route in `/openfecwebapp/routes.py`
 ````
-@app.route('/debts/')
+@app.route('/foo/')
 def foo():
     return render_template(
         'datatable.html',

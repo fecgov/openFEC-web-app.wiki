@@ -75,4 +75,9 @@ var foo = [
 Each object represents a column, in order. `Data` is the column parameter. If `data` is an object, we can drill down to the specific property with passing a function to  `render`. In the function, `row` would be object property. The size of columns are handled by class names, and `dateColumn` and `currencyColumn` are available to show column data in date or currency formats.
 
 At the end of the file, don't forget to add the variable to `module.exports` with `foo: foo`.
+
+Make sure changes to javascript are compiled:
+Run ```npm run watch``` once, to compile JS automatically upon saving.
+-or-
+Run ```npm run build``` upon saving to compile the JS manually. 
  

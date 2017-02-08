@@ -76,8 +76,8 @@ Each object represents a column, in order. `Data` is the column parameter. If `d
 
 At the end of the file, don't forget to add the variable to `module.exports` with `foo: foo`.
 
-Make sure changes to javascript are compiled:
-Run ```npm run watch``` once, to compile JS automatically upon saving.
--or-
-Run ```npm run build``` upon saving to compile the JS manually. 
+Make sure changes to javascript and scss are compiled:
+Run ```npm run watch``` once, to watch for changes to .js and .scss.
+-Or-
+Run ```npm run build``` after saving to compile the .js and .scss manually. 
  
